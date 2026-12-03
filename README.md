@@ -27,3 +27,9 @@
 [ ] Unit tests for the totals logic
 [ ] Client list and invoice history
 [ ] Direct PDF export
+# ![Ledgerly screenshot](screenshot.png)
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/fc769951-b6c1-46ef-8569-1ad34acd5a43" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/fd3e107d-566a-4292-b679-72dd6bcae0b6" />
+
+
+
