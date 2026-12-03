@@ -1,7 +1,7 @@
 # ledgerly
 # A free, browser-based invoice generator for freelancers and small businesses. No backend, no sign-up: everything runs in your browser.
 
-# Live demo: https://YOUR-USERNAME.github.io/ledgerly
+# Live demo: https://Phophi824.github.io/ledgerly
 
 # Features
 # Live invoice preview that updates as you type
