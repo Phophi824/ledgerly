@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ledgerly – Free Invoice Generator</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Ledgerly</h1><p>Create a clean invoice in a minute. Nothing leaves your browser.</p></header>
+<main>
+<section class="panel" aria-label="Invoice details">
+<h2>Your business</h2>
+<label for="from">Name</label><input id="from" data-k="from">
+<label for="fromAddr">Address and contact</label><textarea id="fromAddr" data-k="fromAddr"></textarea>
+<h2>Client</h2>
+<label for="to">Name</label><input id="to" data-k="to">
+<label for="toAddr">Address</label><textarea id="toAddr" data-k="toAddr"></textarea>
+<h2>Invoice</h2>
+<div class="row"><div><label for="num">Number</label><input id="num" data-k="num"></div>
+<div><label for="cur">Currency</label><select id="cur" data-k="cur"><option>ZAR</option><option>USD</option><option>EUR</option><option>GBP</option><option>NGN</option><option>KES</option></select></div>
+<div><label for="date">Issued</label><input type="date" id="date" data-k="date"></div>
+<div><label for="due">Due</label><input type="date" id="due" data-k="due"></div>
+<div><label for="tax">Tax %</label><input type="number" min="0" step="0.5" id="tax" data-k="tax"></div>
+<div><label for="disc">Discount %</label><input type="number" min="0" max="100" step="0.5" id="disc" data-k="disc"></div></div>
+<h2>Line items</h2>
+<div id="items"></div>
+<button id="add" type="button">Add item</button>
+<label for="notes">Payment terms or notes</label><textarea id="notes" data-k="notes"></textarea>
+<label class="chk"><input type="checkbox" id="paid"> Mark as paid</label>
+<div class="actions"><button class="primary" id="print" type="button">Print or save as PDF</button><button id="reset" type="button">Clear all</button></div>
+</section>
+<section aria-label="Invoice preview"><div id="sheet"></div></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
